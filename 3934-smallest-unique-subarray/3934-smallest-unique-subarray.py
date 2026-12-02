@@ -1,5 +1,3 @@
-from collections import deque
-
 # two primes numbers for double hashing
 PRIME1 = 1_000_000_007
 PRIME2 = 1_000_000_009
@@ -51,8 +49,14 @@ class Solution:
             freqs[(hash1, hash2)] = 1
             uniques += 1
 
-            powerval1 = pow(base, length-1, PRIME1)
-            powerval2 = pow(base, length-1, PRIME2)
+            # calculate power value
+            powerval1 = base
+            powerval2 = base
+            for _ in range(length-2):
+                powerval1 *= base
+                powerval1 %= PRIME1
+                powerval2 *= base
+                powerval2 %= PRIME2
 
             # Now create all subarrays of current length
             for nextindex in range(length, n):
