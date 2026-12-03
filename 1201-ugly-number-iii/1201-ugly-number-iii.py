@@ -2,10 +2,10 @@ from math import lcm
 
 class Solution:
     def nthUglyNumber(self, n: int, a: int, b: int, c: int) -> int:
-        # filter out same divisors among a, b, and c
+        # remove duplicate divisors - O(1) time
         sorter = sorted(set([a, b, c]))
 
-        # filter out those numbers whose divisors are already available, to avoid repeating multiples
+        # remove numbers whose divisors are already available - O(1) time
         nums = []
         for i in range(len(sorter)-1, 0, -1):
             num1 = sorter[i]
@@ -20,52 +20,53 @@ class Solution:
         nums.append(sorter[0])
         k = len(nums)
 
-        if k == 1: # if all divisibles are same
+        # if only one divisor remains
+        if k == 1: 
             return nums[0] * n
         
-        # what max value can the answer have
+        # what max value can the answer have - O(1) time
         boundry = min(num * n for num in nums)
         
-        # calculate joint-lcms and collective_lcm in advance
+        # calculate pairwise and collective LCMs in advance - O(1) time
         indv_lcms = []
         collective_lcm = 0
 
         if k == 2:
-            # only indv lcms
             indv_lcms.append(lcm(nums[0], nums[1]))
         else: # k == 3
-            # indv lcms
             for i in range(k):
                 num1 = nums[i]
                 num2 = nums[0] if i == 2 else nums[i+1]
                 indv_lcms.append(lcm(num1, num2))
-            # coll lcms
+
             collective_lcm = lcm(*nums)
 
-        # ranges
+        # set the binary search range
         left = 1
         right = boundry
         total_muls = 0
 
-        # Binary search the correct boundry
+        # Binary search for the nth ugly number - O(log(boundry)) time
         while left <= right:
             mid = (left + right) >> 1
 
-            # calculate total multiples
+            # count all multiples upto mid - O(1) time
             total_muls = sum((mid // num) for num in nums)
 
-            # collect repeated multiples and subtract from total multiples
+            # subtract common multiples using pairwise LCMs - O(1) time
             total_muls -= sum((mid // indv_lcm) for indv_lcm in indv_lcms)
 
-            # add collective mul if k > 2, because only 2 elements are already addressed
-            if k > 2:
+            # add back common multiples shared by all three divisors
+            if k == 3:
                 collective_muls = mid // collective_lcm
                 total_muls += (2 * collective_muls)
 
-            # shift to other half, if more multiples than n goto left part, else goto right part
+            # adjust the search range based on the number of multiples found
             if total_muls >= n:
                 right = mid - 1
             else:
                 left = mid + 1
 
         return left
+
+# Overall: O(log(boundry)) time and O(1) space
