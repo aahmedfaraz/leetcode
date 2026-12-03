@@ -59,7 +59,7 @@ class Solution:
             # add back common multiples shared by all three divisors
             if k == 3:
                 collective_muls = mid // collective_lcm
-                total_muls += (2 * collective_muls)
+                total_muls += collective_muls
 
             # adjust the search range based on the number of multiples found
             if total_muls >= n:
