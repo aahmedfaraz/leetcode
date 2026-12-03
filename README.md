@@ -223,6 +223,7 @@ This repo contains my leetcode practice
 | [0374-guess-number-higher-or-lower](https://github.com/aahmedfaraz/leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0441-arranging-coins](https://github.com/aahmedfaraz/leetcode/tree/master/0441-arranging-coins) |
 | [0704-binary-search](https://github.com/aahmedfaraz/leetcode/tree/master/0704-binary-search) |
+| [1201-ugly-number-iii](https://github.com/aahmedfaraz/leetcode/tree/master/1201-ugly-number-iii) |
 | [1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold](https://github.com/aahmedfaraz/leetcode/tree/master/1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/aahmedfaraz/leetcode/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3661-maximum-walls-destroyed-by-robots](https://github.com/aahmedfaraz/leetcode/tree/master/3661-maximum-walls-destroyed-by-robots) |
@@ -702,6 +703,7 @@ This repo contains my leetcode practice
 | [1103-distribute-candies-to-people](https://github.com/aahmedfaraz/leetcode/tree/master/1103-distribute-candies-to-people) |
 | [1175-prime-arrangements](https://github.com/aahmedfaraz/leetcode/tree/master/1175-prime-arrangements) |
 | [1185-day-of-the-week](https://github.com/aahmedfaraz/leetcode/tree/master/1185-day-of-the-week) |
+| [1201-ugly-number-iii](https://github.com/aahmedfaraz/leetcode/tree/master/1201-ugly-number-iii) |
 | [1323-maximum-69-number](https://github.com/aahmedfaraz/leetcode/tree/master/1323-maximum-69-number) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/aahmedfaraz/leetcode/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1518-water-bottles](https://github.com/aahmedfaraz/leetcode/tree/master/1518-water-bottles) |
@@ -1027,6 +1029,7 @@ This repo contains my leetcode practice
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/aahmedfaraz/leetcode/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/aahmedfaraz/leetcode/tree/master/1201-ugly-number-iii) |
 | [1952-three-divisors](https://github.com/aahmedfaraz/leetcode/tree/master/1952-three-divisors) |
 ## Design
 |  |
@@ -1045,6 +1048,7 @@ This repo contains my leetcode practice
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/aahmedfaraz/leetcode/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/aahmedfaraz/leetcode/tree/master/1201-ugly-number-iii) |
 ## Interactive
 |  |
 | ------- |
@@ -1211,4 +1215,20 @@ This repo contains my leetcode practice
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/aahmedfaraz/leetcode/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/aahmedfaraz/leetcode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/aahmedfaraz/leetcode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/aahmedfaraz/leetcode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/aahmedfaraz/leetcode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
