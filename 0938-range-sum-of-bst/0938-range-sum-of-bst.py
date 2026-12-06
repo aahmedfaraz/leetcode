@@ -6,16 +6,19 @@
 #         self.right = right
 class Solution:
     def rangeSumBST(self, root: TreeNode | None, low: int, high: int) -> int:
+        if not root:
+            return 0
+
         sumval = 0
-        def dfs(root):
-            nonlocal sumval
-            if not root:
-                return
-            if low <= root.val and root.val <= high:
-                sumval += root.val
-            if root.left:
-                dfs(root.left)
-            if root.right:
-                dfs(root.right)
-        dfs(root)
+        que = [root]
+
+        while que:
+            node = que.pop()
+            if low <= node.val and node.val <= high:
+                sumval += node.val
+            if node.left:
+                que.append(node.left)
+            if node.right:
+                que.append(node.right)
+
         return sumval
