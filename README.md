@@ -900,6 +900,7 @@ This repo contains my leetcode practice
 | [0543-diameter-of-binary-tree](https://github.com/aahmedfaraz/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/aahmedfaraz/leetcode/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0563-binary-tree-tilt](https://github.com/aahmedfaraz/leetcode/tree/master/0563-binary-tree-tilt) |
+| [0938-range-sum-of-bst](https://github.com/aahmedfaraz/leetcode/tree/master/0938-range-sum-of-bst) |
 | [0993-cousins-in-binary-tree](https://github.com/aahmedfaraz/leetcode/tree/master/0993-cousins-in-binary-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aahmedfaraz/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Depth-First Search
@@ -935,6 +936,7 @@ This repo contains my leetcode practice
 | [0543-diameter-of-binary-tree](https://github.com/aahmedfaraz/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/aahmedfaraz/leetcode/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0563-binary-tree-tilt](https://github.com/aahmedfaraz/leetcode/tree/master/0563-binary-tree-tilt) |
+| [0938-range-sum-of-bst](https://github.com/aahmedfaraz/leetcode/tree/master/0938-range-sum-of-bst) |
 | [0993-cousins-in-binary-tree](https://github.com/aahmedfaraz/leetcode/tree/master/0993-cousins-in-binary-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aahmedfaraz/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
@@ -975,6 +977,7 @@ This repo contains my leetcode practice
 | [0530-minimum-absolute-difference-in-bst](https://github.com/aahmedfaraz/leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/aahmedfaraz/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0563-binary-tree-tilt](https://github.com/aahmedfaraz/leetcode/tree/master/0563-binary-tree-tilt) |
+| [0938-range-sum-of-bst](https://github.com/aahmedfaraz/leetcode/tree/master/0938-range-sum-of-bst) |
 | [0993-cousins-in-binary-tree](https://github.com/aahmedfaraz/leetcode/tree/master/0993-cousins-in-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -1014,6 +1017,7 @@ This repo contains my leetcode practice
 | [0173-binary-search-tree-iterator](https://github.com/aahmedfaraz/leetcode/tree/master/0173-binary-search-tree-iterator) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/aahmedfaraz/leetcode/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/aahmedfaraz/leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0938-range-sum-of-bst](https://github.com/aahmedfaraz/leetcode/tree/master/0938-range-sum-of-bst) |
 ## Database
 |  |
 | ------- |
