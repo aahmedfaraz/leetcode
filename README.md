@@ -110,6 +110,7 @@ This repo contains my leetcode practice
 | [0645-set-mismatch](https://github.com/aahmedfaraz/leetcode/tree/master/0645-set-mismatch) |
 | [0679-24-game](https://github.com/aahmedfaraz/leetcode/tree/master/0679-24-game) |
 | [0682-baseball-game](https://github.com/aahmedfaraz/leetcode/tree/master/0682-baseball-game) |
+| [0697-degree-of-an-array](https://github.com/aahmedfaraz/leetcode/tree/master/0697-degree-of-an-array) |
 | [0704-binary-search](https://github.com/aahmedfaraz/leetcode/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/aahmedfaraz/leetcode/tree/master/0705-design-hashset) |
 | [0739-daily-temperatures](https://github.com/aahmedfaraz/leetcode/tree/master/0739-daily-temperatures) |
@@ -387,6 +388,7 @@ This repo contains my leetcode practice
 | [0500-keyboard-row](https://github.com/aahmedfaraz/leetcode/tree/master/0500-keyboard-row) |
 | [0575-distribute-candies](https://github.com/aahmedfaraz/leetcode/tree/master/0575-distribute-candies) |
 | [0645-set-mismatch](https://github.com/aahmedfaraz/leetcode/tree/master/0645-set-mismatch) |
+| [0697-degree-of-an-array](https://github.com/aahmedfaraz/leetcode/tree/master/0697-degree-of-an-array) |
 | [0705-design-hashset](https://github.com/aahmedfaraz/leetcode/tree/master/0705-design-hashset) |
 | [0748-shortest-completing-word](https://github.com/aahmedfaraz/leetcode/tree/master/0748-shortest-completing-word) |
 | [0771-jewels-and-stones](https://github.com/aahmedfaraz/leetcode/tree/master/0771-jewels-and-stones) |
