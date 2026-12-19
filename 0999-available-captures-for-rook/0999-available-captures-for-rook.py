@@ -1,38 +1,53 @@
-
 class Solution:
-    def numRookCaptures(self, board: List[List[str]]) -> int:
-
-        # Find the rook
+    def numRookCaptures(self, board: list[list[str]]) -> int:
+        # Find Rook
+        row, col = -1, -1
         for r in range(8):
+            found = False
             for c in range(8):
                 if board[r][c] == 'R':
-                    rook_r, rook_c = r, c
-
-        # Four possible directions
-        directions = [
-            (-1, 0),  # Up
-            (1, 0),   # Down
-            (0, -1),  # Left
-            (0, 1)    # Right
-        ]
-
-        count = 0
-
-        for dr, dc in directions:
-
-            r = rook_r + dr
-            c = rook_c + dc
-
-            while 0 <= r < 8 and 0 <= c < 8:
-
-                if board[r][c] == 'B':
+                    row, col = r, c
+                    found = True
                     break
+            if found:
+                break
 
-                if board[r][c] == 'p':
-                    count += 1
-                    break
+        attacks = 0
 
-                r += dr
-                c += dc
+        # Travel left
+        for c in range(col-1, -1, -1):
+            element = board[row][c]
+            if element == 'B':
+                break
+            if element == 'p':
+                attacks += 1
+                break
 
-        return count
+        # Travel right
+        for c in range(col+1, 8):
+            element = board[row][c]
+            if element == 'B':
+                break
+            if element == 'p':
+                attacks += 1
+                break
+
+        # Travel up
+        for r in range(row-1, -1, -1):
+            element = board[r][col]
+            if element == 'B':
+                break
+            if element == 'p':
+                attacks += 1
+                break
+
+        # Travel down
+        for r in range(row+1, 8):
+            element = board[r][col]
+            if element == 'B':
+                break
+            if element == 'p':
+                attacks += 1
+                break
+
+        return attacks
