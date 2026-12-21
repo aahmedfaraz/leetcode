@@ -111,6 +111,7 @@ This repo contains my leetcode practice
 | [0679-24-game](https://github.com/aahmedfaraz/leetcode/tree/master/0679-24-game) |
 | [0682-baseball-game](https://github.com/aahmedfaraz/leetcode/tree/master/0682-baseball-game) |
 | [0697-degree-of-an-array](https://github.com/aahmedfaraz/leetcode/tree/master/0697-degree-of-an-array) |
+| [0699-falling-squares](https://github.com/aahmedfaraz/leetcode/tree/master/0699-falling-squares) |
 | [0704-binary-search](https://github.com/aahmedfaraz/leetcode/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/aahmedfaraz/leetcode/tree/master/0705-design-hashset) |
 | [0739-daily-temperatures](https://github.com/aahmedfaraz/leetcode/tree/master/0739-daily-temperatures) |
@@ -477,6 +478,7 @@ This repo contains my leetcode practice
 ## Ordered Set
 |  |
 | ------- |
+| [0699-falling-squares](https://github.com/aahmedfaraz/leetcode/tree/master/0699-falling-squares) |
 | [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/aahmedfaraz/leetcode/tree/master/3510-minimum-pair-removal-to-sort-array-ii) |
 ## Two Pointers
 |  |
@@ -1257,4 +1259,8 @@ This repo contains my leetcode practice
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/aahmedfaraz/leetcode/tree/master/1201-ugly-number-iii) |
+## Segment Tree
+|  |
+| ------- |
+| [0699-falling-squares](https://github.com/aahmedfaraz/leetcode/tree/master/0699-falling-squares) |
 <!---LeetCode Topics End-->
