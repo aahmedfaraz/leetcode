@@ -127,6 +127,7 @@ This repo contains my leetcode practice
 | [0999-available-captures-for-rook](https://github.com/aahmedfaraz/leetcode/tree/master/0999-available-captures-for-rook) |
 | [1002-find-common-characters](https://github.com/aahmedfaraz/leetcode/tree/master/1002-find-common-characters) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/aahmedfaraz/leetcode/tree/master/1018-binary-prefix-divisible-by-5) |
+| [1037-valid-boomerang](https://github.com/aahmedfaraz/leetcode/tree/master/1037-valid-boomerang) |
 | [1046-last-stone-weight](https://github.com/aahmedfaraz/leetcode/tree/master/1046-last-stone-weight) |
 | [1051-height-checker](https://github.com/aahmedfaraz/leetcode/tree/master/1051-height-checker) |
 | [1200-minimum-absolute-difference](https://github.com/aahmedfaraz/leetcode/tree/master/1200-minimum-absolute-difference) |
@@ -726,6 +727,7 @@ This repo contains my leetcode practice
 | [0509-fibonacci-number](https://github.com/aahmedfaraz/leetcode/tree/master/0509-fibonacci-number) |
 | [0598-range-addition-ii](https://github.com/aahmedfaraz/leetcode/tree/master/0598-range-addition-ii) |
 | [0679-24-game](https://github.com/aahmedfaraz/leetcode/tree/master/0679-24-game) |
+| [1037-valid-boomerang](https://github.com/aahmedfaraz/leetcode/tree/master/1037-valid-boomerang) |
 | [1103-distribute-candies-to-people](https://github.com/aahmedfaraz/leetcode/tree/master/1103-distribute-candies-to-people) |
 | [1175-prime-arrangements](https://github.com/aahmedfaraz/leetcode/tree/master/1175-prime-arrangements) |
 | [1185-day-of-the-week](https://github.com/aahmedfaraz/leetcode/tree/master/1185-day-of-the-week) |
@@ -1126,6 +1128,7 @@ This repo contains my leetcode practice
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/aahmedfaraz/leetcode/tree/master/0149-max-points-on-a-line) |
 | [0223-rectangle-area](https://github.com/aahmedfaraz/leetcode/tree/master/0223-rectangle-area) |
+| [1037-valid-boomerang](https://github.com/aahmedfaraz/leetcode/tree/master/1037-valid-boomerang) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/aahmedfaraz/leetcode/tree/master/1401-circle-and-rectangle-overlapping) |
 ## Union-Find
 |  |
